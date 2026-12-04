@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /*?setlang=
+Disallow: /*&setlang=
 
 Sitemap: https://csv-excelfix.format-portal.com/sitemap.xml
